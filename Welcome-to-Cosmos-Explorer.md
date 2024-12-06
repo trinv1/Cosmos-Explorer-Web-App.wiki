@@ -8,4 +8,4 @@ Explore the universe with Cosmos Explorer! This app allows you to:
 Pages Included in app:
 Home Page: 
 Galaxies Page: 
-Favourites Page: 
+Favourites Page: https://github.com/trinv1/Cosmos-Explorer-Web-App/wiki/Favourites-Page
