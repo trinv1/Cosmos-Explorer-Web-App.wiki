@@ -1,4 +1,4 @@
-**The Galaxies Page is where you can explore various galaxies. Each galaxy displays: **
+**The Galaxies Page is where you can explore various galaxies. Each galaxy displays:**
 - Its name and description.
 - A high quality image
 
