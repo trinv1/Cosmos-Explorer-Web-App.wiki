@@ -1,0 +1,8 @@
+Welcome to the Cosmos-Explorer-Web-App wiki!
+
+Explore the universe with Cosmos Explorer! This app allows you to:
+- Browse and learn about galaxies.
+- Save your favorite galaxies for easy access.
+- Enjoy a sleek and user-friendly interface.
+
+
