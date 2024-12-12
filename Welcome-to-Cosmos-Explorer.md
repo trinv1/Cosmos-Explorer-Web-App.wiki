@@ -9,4 +9,5 @@
 - Home Page: https://github.com/trinv1/Cosmos-Explorer-Web-App/wiki/Home-Page
 - Galaxies Page: https://github.com/trinv1/Cosmos-Explorer-Web-App/wiki/Galaxies-Page
 - Favourites Page: https://github.com/trinv1/Cosmos-Explorer-Web-App/wiki/Favourites-Page
+- Edit Link Page: https://github.com/trinv1/Cosmos-Explorer-Web-App/wiki/Edit-Link-Page
 
